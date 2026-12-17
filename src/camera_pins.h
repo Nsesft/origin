@@ -22,6 +22,8 @@ constexpr uint8_t UART2_TX_GPIO_NUM = 39;
 constexpr uint8_t STATUS_LED_GPIO   = 46;
 constexpr uint8_t WS2812_GPIO_NUM   = 48;
 
+constexpr int8_t CAMERA_MODEL_AI_THINKER = -1;
+
 #else
 #error "Camera model not selected"
 #endif
