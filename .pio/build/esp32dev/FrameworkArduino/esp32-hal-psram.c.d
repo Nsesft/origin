@@ -107,4 +107,7 @@
  /home/user/.platformio/packages/framework-arduinoespressif32@3.20017.241212+sha.dcc1105b/cores/esp32/esp32-hal-bt.h \
  /home/user/.platformio/packages/framework-arduinoespressif32@3.20017.241212+sha.dcc1105b/cores/esp32/esp32-hal-psram.h \
  /home/user/.platformio/packages/framework-arduinoespressif32@3.20017.241212+sha.dcc1105b/cores/esp32/esp32-hal-rgb-led.h \
- /home/user/.platformio/packages/framework-arduinoespressif32@3.20017.241212+sha.dcc1105b/cores/esp32/esp32-hal-cpu.h
+ /home/user/.platformio/packages/framework-arduinoespressif32@3.20017.241212+sha.dcc1105b/cores/esp32/esp32-hal-cpu.h \
+ /home/user/.platformio/packages/framework-arduinoespressif32@3.20017.241212+sha.dcc1105b/tools/sdk/esp32s3/include/soc/esp32s3/include/soc/efuse_reg.h \
+ /home/user/.platformio/packages/framework-arduinoespressif32@3.20017.241212+sha.dcc1105b/tools/sdk/esp32s3/include/esp_hw_support/include/soc/esp32s3/spiram.h \
+ /home/user/.platformio/packages/framework-arduinoespressif32@3.20017.241212+sha.dcc1105b/tools/sdk/esp32s3/include/esp_rom/include/esp32s3/rom/cache.h

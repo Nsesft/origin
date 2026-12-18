@@ -93,4 +93,22 @@
  src/camera_index.h \
  /home/user/.platformio/packages/framework-arduinoespressif32@3.20017.241212+sha.dcc1105b/cores/esp32/esp32-hal-log.h \
  /home/user/.platformio/packages/framework-arduinoespressif32@3.20017.241212+sha.dcc1105b/tools/sdk/esp32s3/include/log/include/esp_log.h \
- /home/user/.platformio/packages/framework-arduinoespressif32@3.20017.241212+sha.dcc1105b/tools/sdk/esp32s3/include/log/include/esp_log_internal.h
+ /home/user/.platformio/packages/framework-arduinoespressif32@3.20017.241212+sha.dcc1105b/tools/sdk/esp32s3/include/log/include/esp_log_internal.h \
+ /home/user/.platformio/packages/framework-arduinoespressif32@3.20017.241212+sha.dcc1105b/tools/sdk/esp32s3/include/esp-dl/include/model_zoo/human_face_detect_msr01.hpp \
+ /home/user/.platformio/packages/framework-arduinoespressif32@3.20017.241212+sha.dcc1105b/tools/sdk/esp32s3/include/esp-dl/include/detect/dl_detect_define.hpp \
+ /home/user/.platformio/packages/framework-arduinoespressif32@3.20017.241212+sha.dcc1105b/tools/sdk/esp32s3/include/esp-dl/include/model_zoo/human_face_detect_mnp01.hpp \
+ /home/user/.platformio/packages/framework-arduinoespressif32@3.20017.241212+sha.dcc1105b/tools/sdk/esp32s3/include/esp-dl/include/model_zoo/face_recognition_tool.hpp \
+ /home/user/.platformio/packages/framework-arduinoespressif32@3.20017.241212+sha.dcc1105b/tools/sdk/esp32s3/include/esp-dl/include/typedef/dl_variable.hpp \
+ /home/user/.platformio/packages/framework-arduinoespressif32@3.20017.241212+sha.dcc1105b/tools/sdk/esp32s3/include/esp-dl/include/tool/dl_tool.hpp \
+ /home/user/.platformio/packages/framework-arduinoespressif32@3.20017.241212+sha.dcc1105b/tools/sdk/esp32s3/include/esp-dl/include/dl_define.hpp \
+ /home/user/.platformio/packages/framework-arduinoespressif32@3.20017.241212+sha.dcc1105b/tools/sdk/esp32s3/include/esp-dl/include/math/dl_math.hpp \
+ /home/user/.platformio/packages/framework-arduinoespressif32@3.20017.241212+sha.dcc1105b/tools/sdk/esp32s3/include/esp-dl/include/math/dl_math_matrix.hpp \
+ /home/user/.platformio/packages/framework-arduinoespressif32@3.20017.241212+sha.dcc1105b/tools/sdk/esp32s3/include/spi_flash/include/esp_partition.h \
+ /home/user/.platformio/packages/framework-arduinoespressif32@3.20017.241212+sha.dcc1105b/tools/sdk/esp32s3/include/spi_flash/include/esp_flash.h \
+ /home/user/.platformio/packages/framework-arduinoespressif32@3.20017.241212+sha.dcc1105b/tools/sdk/esp32s3/include/hal/include/hal/spi_flash_types.h \
+ /home/user/.platformio/packages/framework-arduinoespressif32@3.20017.241212+sha.dcc1105b/tools/sdk/esp32s3/include/hal/include/hal/esp_flash_err.h \
+ /home/user/.platformio/packages/framework-arduinoespressif32@3.20017.241212+sha.dcc1105b/tools/sdk/esp32s3/include/spi_flash/include/esp_spi_flash.h \
+ /home/user/.platformio/packages/framework-arduinoespressif32@3.20017.241212+sha.dcc1105b/tools/sdk/esp32s3/include/spi_flash/include/esp_spi_flash_counters.h \
+ /home/user/.platformio/packages/framework-arduinoespressif32@3.20017.241212+sha.dcc1105b/tools/sdk/esp32s3/include/esp-dl/include/model_zoo/face_recognition_112_v1_s16.hpp \
+ /home/user/.platformio/packages/framework-arduinoespressif32@3.20017.241212+sha.dcc1105b/tools/sdk/esp32s3/include/esp-dl/include/model_zoo/face_recognizer.hpp \
+ /home/user/.platformio/packages/framework-arduinoespressif32@3.20017.241212+sha.dcc1105b/tools/sdk/esp32s3/include/esp-dl/include/model_zoo/face_recognition_112_v1_s8.hpp
